@@ -1,0 +1,28 @@
+
+/* Menghilangkan scrollbar tapi tetap bisa scroll */
+.no-scrollbar::-webkit-scrollbar {
+    display: none; /* Untuk Chrome, Safari, dan Opera */
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;  /* Untuk Internet Explorer dan Edge lama */
+    scrollbar-width: none;  /* Untuk Firefox */
+    overflow-y: auto; /* Pastikan fungsi scroll tetap aktif */
+}
+
+.nav-item{
+    padding: 7px 5px 0 5px;
+}
+
+.btn-outline-secondary{
+    border-radius: 4px;
+}
+
+.date{
+    font-size: 0.8rem
+}
+
+.article-tag{
+    text-align: center;
+    display: block
+}
